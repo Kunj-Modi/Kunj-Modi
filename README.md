@@ -1,16 +1,17 @@
-## Hi there 👋
+# Kunj Modi
 
-<!--
-**Kunj-Modi/Kunj-Modi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & Data Science undergraduate working in reinforcement learning and embedded systems.
 
-Here are some ideas to get you started:
+- Firmware Engineer Intern, MeshNet Electronics
+- Low Voltage Systems Head, DJS Racing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Work
+- IoT firmware (FreeRTOS, ESP32, DLMS, Modbus)
+- Backend systems (Django, AWS)
+
+## Projects
+- Multi-agent RL for inventory optimization
+- RL-based F1 race strategy optimization
+
+## Tech
+Python, PyTorch, C/C++, FreeRTOS, Django
